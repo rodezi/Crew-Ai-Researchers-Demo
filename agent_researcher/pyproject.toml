@@ -1,0 +1,24 @@
+[project]
+name = "agent_researcher"
+version = "0.1.0"
+description = "agent-researcher using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=1.2.1",
+    "ddgs>=9.11.4",
+]
+
+[project.scripts]
+agent_researcher = "agent_researcher.main:run"
+run_crew = "agent_researcher.main:run"
+train = "agent_researcher.main:train"
+replay = "agent_researcher.main:replay"
+test = "agent_researcher.main:test"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

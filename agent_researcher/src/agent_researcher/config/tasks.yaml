@@ -1,0 +1,17 @@
+research_task:
+  description: >
+    Conduct a thorough research about AI Agents and LLM's applications.
+    Make sure you find any interesting and relevant information given about different frameworks.
+    Summarize your findings into a list of the most relevant points.
+  expected_output: >
+    A list with 10 bullet points of the most relevant information about {topic}
+  agent: researcher
+
+ai_enginner_task:
+  description: >
+    Review the context you got and expand each topic into a full section for an AI agents report.
+    Make sure the report is detailed and contains any and all relevant information.
+  expected_output: >
+    A fully fledged report with the main topics, each with a full section of information.
+    Formatted as markdown without '```'
+  agent: ai_enginner
